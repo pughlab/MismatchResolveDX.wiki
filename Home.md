@@ -17,7 +17,7 @@ git clone git@github.com:pughlab/MismatchResolveDX.git
 ## Table of contents
 1) [Input file format](https://github.com/pughlab/MismatchResolveDX/wiki/Input-files)
 2) [Workflow (How to start a project)](https://github.com/pughlab/MismatchResolveDX/wiki/Workflow-(running-a-pipeline))
-3) [DNA Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/Conventional DNA‐Seq Pipeline)
+3) [DNA Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/Conventional-DNA‐Seq-Pipeline)
 4) [Methylation Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/EM‐Seq-Pipeline)
     1) [Running individual tools](https://github.com/pughlab/MismatchResolveDX/wiki/Running-individual-tools-(EM))
     2) [Pipeline Output](https://github.com/pughlab/MismatchResolveDX/wiki/Directory-Structure-(EM))
