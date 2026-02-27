@@ -11,7 +11,7 @@ For targeted-sequencing panels, a bed file containing target regions should be p
 
 <pre><code>module load perl
 
-perl ~/git/pipeline-suite/scripts/format_intervals_bed.pl \
+perl ~/git/MismatchResolveDx/scripts/format_intervals_bed.pl \
 -b /path/to/base/intervals.bed \
 -r /path/to/reference.fa
 </code></pre>
@@ -27,7 +27,7 @@ I suggest always first running the pipeline with the --dry-run flag. This will g
 <pre><code>module load perl
 
 # Run the MismatchResolveDX pipeline as a full block
-perl ~/git/MismatchResolveDX/pughlab_multimmr_pipeline.pl \
+perl ~/git/MismatchResolveDx/pughlab_multimmr_pipeline.pl \
 -w /path/to/swgs_pipeline_config.yaml \
 -s /path/to/swgs_fastq_config.yaml \
 -t /path/to/dna_pipeline_config.yaml \
@@ -40,7 +40,7 @@ perl ~/git/MismatchResolveDX/pughlab_multimmr_pipeline.pl \
 --dry-run { optional }
 
 # Or, run the pipeline in separate stages (ie, preprocessing first, then once that's complete, run the QC and variant calling stages)
-perl ~/git/pipeline-suite/pughlab_dnaseq_pipeline.pl \
+perl ~/git/MismatchResolveDx/pughlab_dnaseq_pipeline.pl \
 -w /path/to/swgs_pipeline_config.yaml \
 -s /path/to/swgs_fastq_config.yaml \
 --preprocessing \
@@ -50,7 +50,7 @@ perl ~/git/pipeline-suite/pughlab_dnaseq_pipeline.pl \
 --remove \
 --dry-run { optional }
 
-perl ~/git/pipeline-suite/pughlab_dnaseq_pipeline.pl \
+perl ~/git/MismatchResolveDx/pughlab_dnaseq_pipeline.pl \
 -t /path/to/dna_pipeline_config.yaml \
 -d /path/to/dna_fastq_config.yaml \
 --preprocessing \
@@ -60,7 +60,7 @@ perl ~/git/pipeline-suite/pughlab_dnaseq_pipeline.pl \
 --remove \
 --dry-run { optional }
 
-perl ~/git/pipeline-suite/pughlab_emseq_pipeline.pl \
+perl ~/git/MismatchResolveDx/pughlab_emseq_pipeline.pl \
 -f /path/to/em_pipeline_config.yaml \
 -e /path/to/em_fastq_config.yaml \
 --fastq_prep \
@@ -72,7 +72,7 @@ perl ~/git/pipeline-suite/pughlab_emseq_pipeline.pl \
 --dry-run { optional }
 
 # Generate the cohort-level and patient-level summary files and reports (only run this after each of the above pipelines are complete!):
-perl ~/git/pipeline-suite/scripts/report/make_multimmr_reports.pl \
+perl ~/git/MismatchResolveDx/scripts/report/make_multimmr_reports.pl \
 -w /path/to/swgs_pipeline_config.yaml \
 -d /path/to/dna_pipeline_config.yaml \
 -e /path/to/em_pipeline_config.yaml \
