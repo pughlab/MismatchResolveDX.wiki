@@ -12,7 +12,7 @@ git clone git@github.com:pughlab/MismatchResolveDX.git
 </code></pre>
 
 ## Overview
-![](https://github.com/pughlab/MismatchResolveDX/data/MultiMMR_pipeline_20260202.drawio.png)
+![](https://github.com/pughlab/MismatchResolveDX/blob/main/data/MultiMMR_pipeline_20260202.drawio.png)
 
 ## Table of contents
 1) [Input file format](https://github.com/pughlab/MismatchResolveDX/wiki/Input-files)
