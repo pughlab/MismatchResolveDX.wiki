@@ -19,7 +19,5 @@ git clone git@github.com:pughlab/MismatchResolveDX.git
 2) [Workflow (How to start a project)](https://github.com/pughlab/MismatchResolveDX/wiki/Workflow-(running-a-pipeline))
 3) [DNA Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/Conventional-DNA‐Seq-Pipeline)
 4) [Methylation Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/EM‐Seq-Pipeline)
-    1) [Running individual tools](https://github.com/pughlab/MismatchResolveDX/wiki/Running-individual-tools-(EM))
-    2) [Pipeline Output](https://github.com/pughlab/MismatchResolveDX/wiki/Directory-Structure-(EM))
-5) [sWGS Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/WGS‐Seq-Pipeline)
+5) [sWGS Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/Shallow-WGS-Pipeline)
 6) [Pipeline Summarization](https://github.com/pughlab/MismatchResolveDX/wiki/Summarization)
