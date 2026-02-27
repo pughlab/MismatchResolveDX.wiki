@@ -56,7 +56,7 @@ In all cases, tools will write individual commands to file: `/path/to/output/dir
 <pre><code>perl get_sequencing_metrics.pl \
 -t /path/to/dna_pipeline_config.yaml \
 -d /path/to/output/GATK/gatk_bam.yaml \
--o /path/to/output/BAMQC/SequenceMetrics \
+-o /path/to/output/BAMQC \
 -c slurm \
 --remove \
 --dry-run { if this is a dry-run } \
