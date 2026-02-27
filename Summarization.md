@@ -2,7 +2,7 @@
 Once all of your processing pipelines have completed (conventional DNA-Seq for variant calling, sWGS for tumour fraction estimation and EM-Seq for methylation evaluation), you can combine the results into cohort-level and patient-level outputs.
 
 ## Generate the cohort-level and patient-level summary files and reports (only run this after each of the above pipelines are complete!):
-<pre><code>perl ~/git/MismatchResolveDX/scripts/report/make_multimmr_reports.pl \
+<pre><code>perl ~/git/MismatchResolveDx/scripts/report/make_multimmr_reports.pl \
 -w /path/to/swgs_pipeline_config.yaml \
 -d /path/to/dna_pipeline_config.yaml \
 -e /path/to/em_pipeline_config.yaml \
