@@ -21,3 +21,4 @@ git clone git@github.com:pughlab/MismatchResolveDX.git
 4) [Methylation Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/EM‐Seq-Pipeline)
 5) [sWGS Pipeline](https://github.com/pughlab/MismatchResolveDX/wiki/Shallow-WGS-Pipeline)
 6) [Pipeline Summarization](https://github.com/pughlab/MismatchResolveDX/wiki/Summarization)
+7) [MSI Classifier](https://github.com/pughlab/MismatchResolveDX/wiki/panelMSI)
